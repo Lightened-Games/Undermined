@@ -1,0 +1,71 @@
+UNDERMINED - asset library credits and licences
+================================================
+
+Every third-party file here is CC0 (public domain) or SIL OFL 1.1 (fonts), and allows AI use. No Fab, Epic, Megascans,
+Paragon, Mixamo or marketplace content is used anywhere in the game. These are the raw downloads used to build the game's Content folder.
+Authors checked 2026-11-07 at https://api.polyhaven.com/info/<id>.
+
+Models/PolyHaven/  (CC0 1.0, https://polyhaven.com/license, https://polyhaven.com/a/<id>)
+  modular_fort_01        Rico Cilliers
+  large_castle_door      Tina
+  kite_shield            Ulan Cabanilla
+  wooden_lantern_01      James Ray Cock
+  wine_barrel_01         James Ray Cock
+  Barrel_01              Jorge Camacho
+  wooden_crate_02        James Ray Cock, Jurita Burger
+  wicker_basket_01       Kuutti Siitonen
+  wooden_bucket_02       James Ray Cock
+  wooden_bowl_01         Oliver Harries
+  rusted_spade_01        Blemonade
+  stone_fire_pit         Sebastian Platen
+  round_wooden_table_01  Ulan Cabanilla
+  folding_wooden_stool   Ulan Cabanilla
+  jug_01                 Kuutti Siitonen
+  tree_stump_01          Rob Tuytel
+  wooden_axe             Ulan Cabanilla
+  boulder_01             Rico Cilliers
+  rock_moss_set_01       Kless Gyzen
+  moss_01                Rob Tuytel
+  grass_medium_01        Rob Tuytel, Rico Cilliers
+  grass_medium_02        Rico Cilliers
+  nettle_plant           Rob Tuytel, Rico Cilliers
+  weed_plant_02          Rob Tuytel, Rico Cilliers
+  fern_02                Rob Tuytel, Rico Cilliers
+  fir_sapling            Rob Tuytel, Rico Cilliers
+  dead_tree_trunk        Rob Tuytel
+  wooden_barrels_01      James Ray Cock
+  wooden_crate_01        James Ray Cock
+  wooden_bucket_01       James Ray Cock
+
+Textures/PolyHaven/  (CC0 1.0, https://polyhaven.com/license)
+  cobblestone_floor_08   Rob Tuytel
+  forest_ground_04       Rob Tuytel, Rico Cilliers
+  roof_slates_02         Rob Tuytel
+  medieval_wood          Rob Tuytel
+  wooden_rough_planks    Rob Tuytel
+  mossy_cobblestone      Son Nguyen
+  fabric_leather_02      Rob Tuytel
+  castle_brick_07        Rob Tuytel
+  medieval_blocks_02     Rob Tuytel
+  stone_tiles_02         Charlotte Baglioni
+  old_planks_02          Rob Tuytel
+  rough_wood             Rob Tuytel
+  muddy_tracks           Amal Kumar
+
+Models/Quaternius/  (CC0 1.0, licence files included in each folder, https://quaternius.com)
+  UniversalAnimationLibrary   UAL1_Standard.glb (rig + clips)
+  UniversalAnimationLibrary2  UAL2_Standard.glb (same rig; TreeChopping_Loop is the dig stroke), downloaded
+                              2026-11-09 from quaternius.itch.io/universal-animation-library-2
+  ModularOutfitsFantasy       Female_Peasant + Female_Ranger (the hero: linen, hood, bracers, belt, boots);
+                              Male_Peasant + Male_Ranger (the wall sentries)
+  UniversalBaseCharacters     Superhero_Female_Head (hero) and Superhero_Male_Head (sentries): head-only cuts of the
+                              CC0 base characters made with Tools/extract_ubc_head.py; Hair_SimpleParted (sentries)
+
+Fonts/  (SIL Open Font License 1.1, OFL.txt included in each folder)
+  GrenzeGotisch               Omnibus-Type                 https://fonts.google.com/specimen/Grenze+Gotisch
+  IMFellEnglish (Roman)       Igino Marini                 https://fonts.google.com/specimen/IM+Fell+English
+
+Generated/  (original work made for this project)
+  Textures/Generated/Undermined   start-screen ripple motif, noise, smoke/fire/dirt flipbooks, spark, sinkhole and pit craters (Tools/generate_textures.py)
+  Audio/Generated/Undermined      every sound in the game, synthesised in C++ (UMDSynth) and exported as 16-bit WAV
+  Models/Generated/Undermined     code-built props (well, brazier, tent, woodpile, catapult) exported as glTF
